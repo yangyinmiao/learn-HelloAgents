@@ -12,4 +12,5 @@ dependencies = [
     "numpy",
     "torch",
     "transformers",
+    "google-search-results",
 ]
