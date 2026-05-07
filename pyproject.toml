@@ -9,4 +9,7 @@ dependencies = [
     "tavily-python",
     "openai",
     "dotenv",
+    "numpy",
+    "torch",
+    "transformers",
 ]
