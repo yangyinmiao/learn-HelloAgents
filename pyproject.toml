@@ -1,0 +1,12 @@
+[project]
+name = "learn-helloagents"
+version = "0.1.0"
+description = "helloagents学习笔记"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "requests",
+    "tavily-python",
+    "openai",
+    "dotenv",
+]
